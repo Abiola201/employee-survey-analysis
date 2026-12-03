@@ -29,11 +29,12 @@ This capstone project for the Digitaley Drive Data Analyst Bootcamp analyzes emp
 Built in Power BI across 3 pages:
 ## Dashboard Screenshots
 
-![Overview Page](Overview%20Dashboard.png)
+![Overview Page](Overview%20Employee%20Survey.png)
 
-![Department & Role Page](Department%20&%20Role.png)
+![Department & Role Page](Department%20%26%20Role.png)
 
-![Recommendations Page](Recommendation%20Dashboard.png)
+![Recommendations Page](Recommendation.png)
+
 1. **Overview** — overall KPIs (avg response, % agree/disagree, completion rate), and a sorted bar chart showing agreement by question
 2. **Department & Role** — engagement patterns broken down by department and by role
 3. **Recommendations** — data-driven recommendations for the employer
