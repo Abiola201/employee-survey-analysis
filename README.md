@@ -1,6 +1,6 @@
 # Pierce County Employee Engagement Survey 2026
 
-A Power BI dashboard analyzing 14,725 employee survey responses from Pierce County, WA, to identify which engagement questions employees agreed and disagreed with most, and how engagement patterns vary by department and role.
+A Power BI dashboard analyzing 14,725 survey-answer records from 1,471 unique employees in Pierce County, Washington, to identify engagement patterns across survey questions, departments, and employee roles.
 
 ## Project Overview
 
