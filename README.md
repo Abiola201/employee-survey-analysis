@@ -52,7 +52,7 @@ Power BI (Power Query, DAX, data modeling, dashboard design)
 
 ## Files in This Repository
 
-- `Employee_Survey_Capstone.pbix` — Power BI dashboard file
+- [Employee Survey Capstone.pbix](Employee%20Survey%20Capstone.pbix) — Power BI dashboard file
 - `Employee_Survey_Capstone_Report.docx` — full written analysis report
 - `Employee_Survey.xlsx` — original raw dataset
 - Dashboard screenshots (`.png`)
