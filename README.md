@@ -28,7 +28,7 @@ This capstone project for the Digitaley Drive Data Analyst Bootcamp analyzes emp
 
 Built in Power BI across 3 pages:
 
-## Dashboard Screenshots
+### Dashboard Screenshots
 
 ![Overview Page](images/Overview%20Employee%20Survey.png)
 
